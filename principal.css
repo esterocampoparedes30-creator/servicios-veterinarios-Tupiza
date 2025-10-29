@@ -1,0 +1,164 @@
+.menu {
+  width: 260px;
+  height: 100vh;
+  background-color: #E2ECED;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 0;
+  box-shadow: 2px 0 8px rgba(1, 1, 1, 1.1);
+  overflow-y: auto;
+}
+.menu .logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.menu .logo img {
+  width: 200px;
+  height: 20vh;
+  border-radius: 50%;
+}
+.menu nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.menu nav ul li {
+  margin: 10px 15px;
+}
+.menu nav ul li a {
+  display: block;
+  background-color: #8fd2f3;
+  padding: 12px 15px;
+  border-radius: 8px;
+  color: #013847;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+.menu nav ul li a:hover {
+  background-color: #71B5D8;
+  transform: scale(1.03);
+}
+.submenu ul.sub1 {
+  display: none;
+  margin-top: 5px;
+  margin-left: 10px;
+}
+.submenu:hover ul.sub1 {
+  display: block;
+}
+
+.submenu ul.sub1 li a {
+  background-color: #8fd2f3;
+  font-weight: normal;
+  font-size: 14px;
+}
+#tupiza {
+  text-align: center;
+  margin-left: 30px; 
+  margin-right: 30px;
+  padding: 20px;
+  background-color: #013847;
+}
+.caja {
+  margin-left: 260px; 
+  padding: 20px;
+  background-color: #E2ECED;
+}
+.caja .titulo{
+  text-align: center;
+  margin-bottom: 20px;
+}
+.caja .titulo img{
+  width: 800px;
+  height: 20vh;
+  text-align: center;
+  border-radius: 10%;
+  margin: center;
+}
+*{
+  font-size: 20px;
+  background-color: #E2ECED; 
+   font-family: Arial, sans-serif;
+}
+
+.cajita1 {
+    display: flex;               
+    align-items: center;         
+    gap: 20px;                     
+    background-color: #CDA37B;    
+    border-radius: 15px;          
+    padding: 20px;
+    margin-top: 20px;            
+}
+.cajita1 .chp1 {
+    flex: 1;                       
+    padding: 10px;
+    background-color: rgba(197, 147, 100, 0.9);
+    border-radius: 10px;
+    margin-right: 130px;
+}
+.cajita1 .chp1 h2,
+.cajita1 .chp1 p {
+    text-align: justify;
+    margin: 5px 0;
+    padding: 5px;
+}
+.cajita1 img {
+    width: 500px;                   
+    height: auto;                  
+    border-radius: 10px;
+    margin-left: -130px;
+    padding-left: 0px;
+}
+
+.cajita2 {
+    display: flex;               
+    align-items: center;         
+    gap: 20px;                     
+    background-color: #CDA37B;    
+    border-radius: 15px;          
+    padding: 20px;
+    margin-top: 20px;            
+}
+
+.cajita2 img {
+    width: 500px;                   
+    height: auto;                  
+    border-radius: 10px;
+}
+
+.cajita2 .chp2 {
+    flex: 1;                       
+    padding: 10px;
+    background-color: rgba(197, 147, 100, 0.9);
+    border-radius: 10px;
+}
+
+.cajita2 .chp2 h2,
+.cajita2 .chp2 p {
+    text-align: justify;
+    margin: 5px 0;
+    padding: 5px;
+}
+.cajita3{                   
+    background-color: #CDA37B;    
+    border-radius: 15px;          
+    padding: 20px;
+    margin-top: 20px;  
+    margin-left: 200px;
+    margin-right: 200px;
+}          
+.cajita3 .chp3{
+    padding: 10px;
+    background-color: rgba(197, 147, 100, 0.9);
+    border-radius: 10px;
+}
+.cajita3 img{
+    width: 500px;                   
+    height: auto;                  
+    border-radius: 10px;
+    margin-left: 130px; 
+    margin-top: 20px;
+}
